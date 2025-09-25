@@ -1,0 +1,7 @@
+opencv-python
+librosa
+torch
+torchvision
+torchaudio
+fastapi
+uvicorn

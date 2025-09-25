@@ -1,0 +1,30 @@
+# Configuration for crisis thresholds and emotion patterns
+
+# List of emotions considered negative for the purpose of crisis detection.
+negative_emotions:
+  - sadness
+  - anger
+  - fear
+  - anxiety
+  - stress
+  - depression
+
+# Thresholds for different alert levels based on sustained negative emotions.
+# The `duration_minutes` specifies how long a negative emotion must be
+# detected to trigger the corresponding alert level.
+# The `intensity_threshold` is the minimum emotion intensity required.
+# The `min_data_points` is the minimum number of consecutive data points
+# that must be negative to trigger an alert.
+alert_thresholds:
+  low:
+    duration_minutes: 5
+    intensity_threshold: 0.6
+    min_data_points: 2
+  medium:
+    duration_minutes: 15
+    intensity_threshold: 0.7
+    min_data_points: 3
+  high:
+    duration_minutes: 30
+    intensity_threshold: 0.8
+    min_data_points: 5
